@@ -125,17 +125,19 @@ Title: Senior AI/ML Engineer
 Company: Example Company
 ```
 
-The skill crawls and validates the posting with `scripts/jd_from_url.py`, retries LinkedIn search URLs through their direct job URL when possible, creates and refines `JDs/<Job Name> - <Company>/jd-information.md`, then runs `$bmad-cv-editor` and `$bmad-cover-letter-writer` for that JD workspace.
+The skill crawls and validates the posting with `scripts/jd_from_url.py`, retries LinkedIn search URLs through their direct job URL when possible, creates and refines `JDs/<Job Name> - <Company>/jd-information.md`, persists newly confirmed experience into the unlimited master resume under `resume/`, then runs `$bmad-cv-editor` and `$bmad-cover-letter-writer` for that JD workspace.
+
+The synchronization rule remains active throughout later review: whenever an application question reveals new durable experience or corrects an existing fact, update `resume/` first and then apply the relevant fact to the active JD snapshot. Other JD snapshots remain unchanged historical application versions unless explicitly regenerated.
 
 Expected outputs:
 
 - `JDs/<Job Name> - <Company>/jd-information.md`
 - `JDs/<Job Name> - <Company>/jd-crawl-result.json`
-- `JDs/<Job Name> - <Company>/tex/resume_Dylan.tex`
-- `JDs/<Job Name> - <Company>/tex/sections/*.tex`
-- `JDs/<Job Name> - <Company>/resume_Dylan.pdf`
-- `JDs/<Job Name> - <Company>/Cover Letter <Company>.tex`
-- `JDs/<Job Name> - <Company>/Cover Letter <Company>.pdf`
+- `JDs/<Job Name> - <Company>/cv/resume_Dylan.tex`
+- `JDs/<Job Name> - <Company>/cv/sections/*.tex`
+- `JDs/<Job Name> - <Company>/cv/resume.pdf`
+- `JDs/<Job Name> - <Company>/cover-letter/Cover Letter <Company>.tex`
+- `JDs/<Job Name> - <Company>/cover-letter/Cover Letter <Company>.pdf`
 
 If the crawler cannot access a posting because it is private, blocked, dynamic, or behind a login page, paste the full JD text into chat and continue with the pasted-JD flow.
 
@@ -143,9 +145,10 @@ If the crawler cannot access a posting because it is private, blocked, dynamic, 
 
 1. Copy the full job description into the chat.
 2. Ask `$bmad-cv-editor` to create a new CV version for that JD.
-3. The CV editor should create `JDs/<Job Name> - <Company>/`, save the JD as `jd-information.md`, copy the resume source into that workspace, tailor only the copied files, and place the generated CV PDF in the same JD folder.
-4. Ask `$bmad-cover-letter-writer` to create the cover letter for the same JD.
-5. The cover letter writer should use `JDs/<Job Name> - <Company>/jd-information.md` as the targeting source and place both the `.tex` cover letter and generated PDF in that same JD folder.
+3. After the user confirms or corrects experience, update the master resume under `resume/` first. The master is the fullest factual record and has no page limit.
+4. The CV editor should create `JDs/<Job Name> - <Company>/`, save the JD as `jd-information.md`, copy the current master resume into `cv/`, tailor only that snapshot, and render only `cv/resume.pdf` using a temporary build directory for intermediate files.
+5. Ask `$bmad-cover-letter-writer` to create the cover letter for the same JD.
+6. The cover letter writer should use `JDs/<Job Name> - <Company>/jd-information.md` as the targeting source and place every cover-letter source and output under `cover-letter/`.
 
 The canonical resume under `resume/` should remain unchanged during JD-specific tailoring.
 
@@ -173,7 +176,7 @@ Use `$bmad-cover-letter-writer` when a JD folder already exists and you only nee
 $bmad-cover-letter-writer create a cover letter for JDs/<Job Name> - <Company>/
 ```
 
-The writer reads `jd-information.md`, checks claims against the resume, creates or updates the cover-letter `.tex` file in the same JD folder, and builds the PDF when feasible.
+The writer reads `jd-information.md`, checks claims against the resume, creates or updates the cover-letter `.tex` file under `cover-letter/`, and builds the PDF there when feasible while keeping intermediate LaTeX artifacts temporary.
 
 ### Verification checklist
 

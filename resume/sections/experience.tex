@@ -1,92 +1,101 @@
 %-------------------------------------------------------------------------------
-%	SECTION TITLE
+% SECTION TITLE
 %-------------------------------------------------------------------------------
 \cvsection{Work Experience}
 
-
 %-------------------------------------------------------------------------------
-%	CONTENT
+% CONTENT
 %-------------------------------------------------------------------------------
 \begin{cventries}
 
 %---------------------------------------------------------
-    \cventry
-            {Machine Learning Engineer | Machine Learning Ops} % Job title
-            {Oy L M Ericsson Ab} % Organization
-            {Jorvas, Finland} % Location
-            {Jan. 2023 - Now} % Date(s)
-            {
-                \begin{cvitems}
-                    \item \textbf{ML Application Development:}  Developed ML/AI application for Software-Defined-Network product to detect bad weather conditions using network transmission signals, enabling proactive maintenance and system reliability improvements
-                    \item \textbf{Data Pipeline Optimization:}  Implemented concurrent processing in data pipeline, achieving 100x faster data insertion for time-series network data, significantly improving system scalability for large-scale network operations
-                    \item \textbf{Cloud Infrastructure and MLOps:}  Built and managed cloud-based ML systems using Docker, Kubernetes, and Kaniko for containerization; deployed services with Helm charts; maintained CI/CD pipelines with Jenkins; implemented data versioning with DVC for reproducible ML experiments
-                    \item \textbf{Production System Optimization:} Deployed and maintained ML pipelines using Kubeflow and MLflow, ensuring reliable model lifecycle management and monitoring for mission-critical network applications
-                    \item \textbf{Security and 3pp Management:} Fully manage Third-Party-Product for all Python code bases, ensure released versions comply with GDPR compliance and minimize exposure to security issue.
-                    \item \textbf{Cross-functional Collaboration:} Worked with data scientists, network architects, and product teams to deliver AI-driven solutions for real-time network optimization
-                    \item \textbf{AI Harness Design:} Design systematic workflow for teammate and agentic AI on EWS (Ericsson Web Services), improving x2 speed in producing same quality code without security and performance efficiency trade-off
-                \end{cvitems}
-            }
-     \vspace{4mm}
-%---------------------------------------------------------
-    \cventry
-            {CIO | Business Partner} % Job title
-            {Frontier Leader Institute Vietnam} % Organization
-            {HCM City, Vietnam} % Location
-            {Nov. 2024 - Now} % Date(s)
-            {
-                \begin{cvitems} % Description(s) of tasks/responsibilities
-                    \item \textbf{Human-AI Data Workflow:} Restructured the organization's data pipeline by integrating video recordings, Google Forms, participant feedback, and other operational inputs into a human-AI collaboration workflow, improving knowledge capture and internal information flow.
-                    \item \textbf{Cloud and AI Infrastructure:} Designed and managed cloud infrastructure for website hosting, data storage, AI processing, and chatbot deployments, establishing an AI-native operating environment and enabling up to 5x employee productivity.
-                    \item \textbf{International Partnership Development:} Identified and developed cooperation opportunities between European organizations, universities, and FLI Vietnam, expanding the quality and range of Frontier's product offerings.
-                \end{cvitems}
-            }
-    \vspace{4mm}
+  \cventry
+    {Machine Learning Engineer | Machine Learning Ops}
+    {Oy L M Ericsson Ab}
+    {Jorvas, Finland}
+    {Jan. 2023 - Present}
+    {
+      \begin{cvitems}
+        \item \textbf{End-to-End Production ML:} Own ML features plus their data and training pipelines; implement, tune, and deploy supervised models with TensorFlow and PyTorch, including a production weather-detection application for a software-defined networking product that enables proactive maintenance and reliability decisions.
+        \item \textbf{Experimentation and Reproducibility:} Manage experiments with MLflow, perform hyperparameter tuning, and use DVC for model and data version configuration across repeatable ML lifecycle operations.
+        \item \textbf{Scalable Data Engineering:} Introduced concurrent processing that made time-series network-data insertion 100x faster, improving throughput for large-scale network operations.
+        \item \textbf{Low-Latency Distributed Systems:} Co-developed and deployed Go and gRPC communication across multiple microservices in a highly reliable, low-latency network-transmission environment.
+        \item \textbf{ML Platform Operations:} Build and maintain cloud-based ML delivery with Docker, Kubernetes, Kaniko, Helm, Jenkins, Kubeflow, and MLflow across training, CI/CD, and development clusters, supporting model lifecycle management and monitored production operation for mission-critical network applications.
+        \item \textbf{Observability:} Use Grafana and Prometheus to monitor CI/CD and ML-training clusters plus a development cluster supporting approximately 70 colleagues.
+        \item \textbf{Offline Infrastructure and Services:} Maintain Ericsson's internal EWS web service, Artifactory-supported offline tooling, and development clusters, strengthening reliability, security, and delivery in isolated environments.
+        \item \textbf{Agentic Microservices:} Developed an agentic microservice with LangChain, LangGraph, and prompt engineering to support ML-pipeline and CI/CD orchestration.
+        \item \textbf{Agentic Engineering:} Use Kiro with Claude Opus daily and designed a multi-agent build workflow with Kiro and Amazon Bedrock, using LLM APIs and RAG to pass task context and results between agents through structured log artifacts.
+        \item \textbf{Continuous Agentic CI/CD:} Deployed connected agents that monitor pipelines, notify CI owners, log trouble reports and issues, investigate failures, and recommend solutions; the tooling supports approximately 70 team members and increased identified and resolved issues threefold.
+        \item \textbf{Developer Enablement:} Built a context-aware coding assistant with reusable, role-specific guidance and integrated agent workflows with Jira and Confluence to improve issue handling and consistent task execution.
+        \item \textbf{AI Harness Design:} Designed systematic human--AI workflows on EWS that doubled delivery speed while preserving security, quality, and performance expectations.
+        \item \textbf{Model and Token Optimization:} Calibrate token use and compare model performance to select suitable models for different task types.
+        \item \textbf{Security and Governance:} Run agentic workflows in an Artifactory-controlled environment and own third-party governance across Python codebases, aligning releases with AI-security, GDPR, and internal requirements.
+        \item \textbf{Technical Leadership and Mentorship:} Own training-pipeline features and primary CI operations for a seven-person team; define architecture and adoption guidance, coordinate one or two contributors per task, review code and documentation, onboard colleagues, and mentor newcomers. Previously mentored FPT University bachelor's students.
+        \item \textbf{Cross-Functional Delivery:} Collaborate with data scientists, network architects, product teams, infrastructure engineers, and other stakeholders to translate ambiguous operational needs into maintained AI-driven capabilities for real-time network optimization.
+      \end{cvitems}
+    }
+  \vspace{4mm}
 
 %---------------------------------------------------------
-    \cventry
-            {Research Assistance} % Job title
-            {\href{https://www.bell-labs.com}{Nokia Bell Labs}} % Organization
-            {Espoo, Finland} % Location
-            {Feb. 2022 - Aug. 2022} % Date(s)
-            {
-                \begin{cvitems}
-                    \item Conducted a research project on \textbf{quantifying RNN model performance} for \textbf{robot destination prediction} in obsolete network systems.
-                    \item Designed and implemented a \textbf{real-time matching and scheduling algorithm} to optimize latency and reliability for device-to-control station communication.
-                    \item Developed comprehensive simulations using \textbf{MATLAB} for multi-device scenarios, evaluating and optimizing model performance.
-                    \item Used Python (pandas) extensively for data cleaning, transformation, and enrichment before loading data into databases
-                \end{cvitems}
-            }
-    \vspace{4mm}
+  \cventry
+    {CIO | Business Partner}
+    {Frontier Leader Institute Vietnam}
+    {Ho Chi Minh City, Vietnam}
+    {Nov. 2024 - Present}
+    {
+      \begin{cvitems}
+        \item \textbf{Human--AI Knowledge Workflow:} Restructured data flows across video recordings, Google Forms, participant feedback, and operational inputs into a human--AI workflow, improving knowledge capture and internal information flow.
+        \item \textbf{AI-Native Platform Infrastructure:} Designed and managed cloud infrastructure for website hosting, data storage, AI processing, and chatbot deployments, establishing an integrated AI-enabled operating environment and enabling up to 5x employee productivity.
+        \item \textbf{International Partnerships:} Identified and developed cooperation opportunities between European organizations, universities, and FLI Vietnam, connecting technical capabilities with business needs and product direction while expanding the quality and range of the institute's offerings.
+      \end{cvitems}
+    }
+  \vspace{4mm}
 
 %---------------------------------------------------------
-    \cventry
-            {Machine Learning Engineer} % Job title
-            {\href{https://nexttech.asia/}{Nexttech Group Of Technopreneurs, Ltd. }} % Organization
-            {Hanoi, Vietnam} % Location
-            {Jun. 2019 - Mar. 2020} % Date(s)
-            {
-                \begin{cvitems}
-                    \item {Implementing machine learning to \textbf{enhance OCR system} from given texts with the accuracy of 90\%. }
-                    \item Sold for \textbf{\$10,000} in under 1 month of work leading another teammate
-                    \item {Delivering solution for \textbf{objects and faces detection} in video with the accuracy of 95\%. }
-                    \item {\textbf{Statistically evaluating} customer financial balance (both individuals and organizations). }
-                \end{cvitems}
-            }
-    \vspace{4mm}
+  \cventry
+    {Research Assistant}
+    {\href{https://www.bell-labs.com}{Nokia Bell Labs}}
+    {Espoo, Finland}
+    {Feb. 2022 - Aug. 2022}
+    {
+      \begin{cvitems}
+        \item \textbf{RNN Evaluation:} Quantified RNN performance for robot-destination prediction in obsolete network systems.
+        \item \textbf{Real-Time Scheduling:} Designed and implemented a matching and scheduling algorithm to optimize latency and reliability for device-to-control-station communication.
+        \item \textbf{Simulation:} Developed multi-device simulations in MATLAB to evaluate model performance, system behavior, and operational trade-offs.
+        \item \textbf{Data Preparation:} Used Python and pandas for data cleaning, transformation, and enrichment before loading data into databases.
+      \end{cvitems}
+    }
+  \vspace{4mm}
 
 %---------------------------------------------------------
-    \cventry
-        {Back-end Web Developer}
-        {\href{https://rikkeisoft.com/en/}{RikkeiSoft Co. Ltd }}
-        {Hanoi, Vietnam}
-        {Sep. 2018 - May. 2019}
-        {
-            \begin{cvitems}
-                \item \textbf{Leading 3-person team} to maintain management systems for 2 chain stores with 30+ branches for Japanese customers.
-                \item Building and maintaining the system based on Kintone environment (customized by JavaScript) and Python for computing; categorizing products, price, etc.; outputting report for managers to obtain an overview process of chain stores system.
-            \end{cvitems}
-        }
-    \vspace{4mm}
+  \cventry
+    {Machine Learning Engineer}
+    {\href{https://nexttech.asia/}{Nexttech Group Of Technopreneurs, Ltd.}}
+    {Hanoi, Vietnam}
+    {Jun. 2019 - Mar. 2020}
+    {
+      \begin{cvitems}
+        \item \textbf{OCR:} Improved an OCR system from supplied text data, achieving reported accuracy of 90\%.
+        \item \textbf{Computer Vision:} Delivered video object- and face-detection solutions with reported accuracy of 95\%.
+        \item \textbf{KYC and Financial-Crime Prevention:} Built traditional ML systems for KYC, including computer-vision detection of edited images and voice recognition, supporting financial-crime prevention and bad-credit loan screening.
+        \item \textbf{Financial Analysis:} Statistically evaluated customer financial balances for individuals and organizations.
+        \item \textbf{Commercial Delivery:} Led delivery with another engineer on an ML solution sold for \textbf{\$10,000} within one month.
+      \end{cvitems}
+    }
+  \vspace{4mm}
+
+%---------------------------------------------------------
+  \cventry
+    {Back-end Web Developer}
+    {\href{https://rikkeisoft.com/en/}{RikkeiSoft Co. Ltd}}
+    {Hanoi, Vietnam}
+    {Sep. 2018 - May 2019}
+    {
+      \begin{cvitems}
+        \item \textbf{Team Leadership:} Led a three-person team maintaining management systems for two Japanese retail chains with more than 30 branches.
+        \item \textbf{Application Development:} Built and maintained Kintone systems customized with JavaScript and Python for product categorization, pricing, computation, and management reporting.
+      \end{cvitems}
+    }
 
 %---------------------------------------------------------
 \end{cventries}

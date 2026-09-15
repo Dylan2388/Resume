@@ -7,13 +7,16 @@ description: 'Write or tailor a cover letter in this repo using BMad-style struc
 
 **Goal:** Write or tailor a cover letter in this repository so it is credible, targeted, concise, and consistent with the resume.
 
-**Primary sources:** `resume/resume_Dylan.tex`, `resume/sections/*.tex`, `coverletters/*.tex`, `JDs/*/jd-information.md`, and existing cover letters inside matching `JDs/*/` workspaces
+**Primary sources:** `resume/resume_Dylan.tex`, `resume/sections/*.tex`, `coverletters/*.tex`, `JDs/*/jd-information.md`, and existing cover letters under matching `JDs/*/cover-letter/` workspaces
 
-**Default output location:** the matching `JDs/<Job Name> - <Company>/` folder when a JD workspace exists; `coverletters/` only when no JD workspace exists.
+**Default output location:** `JDs/<Job Name> - <Company>/cover-letter/` when a JD workspace exists; `coverletters/` only when no JD workspace exists.
+
+**Default professional email:** `dylann.pham.96@gmail.com`
 
 ## Core rules
 
 - Preserve factual truth. Do not invent employers, projects, metrics, degrees, visas, locations, referrals, or outcomes.
+- Use `dylann.pham.96@gmail.com` in Dylan Pham's cover-letter sources and outputs unless the user explicitly supplies a newer address. Replace any older address when encountered.
 - Derive claims from the resume source unless the user gives newer facts.
 - Tailor to the target role and company when provided.
 - When a matching JD workspace exists under `JDs/`, read its `jd-information.md` and use it as the primary source for job-specific targeting.
@@ -45,12 +48,14 @@ description: 'Write or tailor a cover letter in this repo using BMad-style struc
 
 ### 2. Choose the target file path
 
-- For JD-specific applications with a matching `JDs/<Job Name> - <Company>/jd-information.md`, store the cover letter `.tex` and generated PDF in that same JD folder.
-- If `jd_folder` is provided, store the cover letter beside `JDs/<jd_folder>/jd-information.md`.
+- For JD-specific applications with a matching `JDs/<Job Name> - <Company>/jd-information.md`, store every cover-letter file under `JDs/<Job Name> - <Company>/cover-letter/`.
+- If `jd_folder` is provided, use `JDs/<jd_folder>/cover-letter/` as the output directory.
 - If no JD workspace exists, store new and edited cover letters under `coverletters/`.
-- If the user names a target company, prefer a descriptive filename such as `Cover Letter <Company>.tex` inside the selected output folder.
+- If the user names a target company, prefer a descriptive filename such as `Cover Letter <Company>.tex` inside `cover-letter/`.
 - If editing an existing letter for the same company in the selected output folder, update that file instead of creating a duplicate.
 - Do not write new cover letters under `examples/`.
+- Create `cover-letter/awesome-cv.cls` as a relative symlink to `../../../awesome-cv.cls` so the letter builds from inside its own directory.
+- Do not leave cover-letter sources, PDFs, or LaTeX build artifacts in the JD workspace root.
 
 ### 3. Determine the persuasion strategy
 
@@ -88,7 +93,8 @@ description: 'Write or tailor a cover letter in this repo using BMad-style struc
 
 - Check the letter against the resume for unsupported claims or contradictions.
 - Re-read for company-name mistakes, role-title mistakes, stale recruiter names, and leftover template placeholders.
-- If feasible, run the LaTeX build for the cover letter and fix syntax issues before claiming completion.
+- If feasible, compile from inside `cover-letter/` with a temporary output directory, copy the final PDF back beside its source, and fix syntax issues before claiming completion.
+- Do not retain `.aux`, `.log`, `.fls`, `.fdb_latexmk`, `.out`, `.xdv`, or `.synctex.gz` files in `cover-letter/` or the JD root.
 
 ## Writing guidance
 
@@ -112,8 +118,9 @@ description: 'Write or tailor a cover letter in this repo using BMad-style struc
 
 ## Output expectations
 
-- For JD-specific applications, create or edit the LaTeX cover letter source in the same folder as the matching `jd-information.md`.
-- Place the generated cover letter PDF in that same JD folder.
+- For JD-specific applications, create or edit the LaTeX cover letter source under the matching workspace's `cover-letter/` directory.
+- Place the generated cover letter PDF in `cover-letter/` beside its source, with all intermediate build files kept temporary and removed.
+- Remove stale root-level cover-letter artifacts when migrating an existing workspace.
 - Use `coverletters/` only for general-purpose cover letters or when no JD workspace exists.
 - In the final report, state:
   - which file was created or changed
