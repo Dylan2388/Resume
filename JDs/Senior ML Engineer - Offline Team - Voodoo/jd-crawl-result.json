@@ -1,0 +1,20 @@
+{
+  "status": "success",
+  "folder": "/Users/dylan/Projects/Resume/JDs/Senior ML Engineer - Offline Team - Voodoo",
+  "jd_file": "/Users/dylan/Projects/Resume/JDs/Senior ML Engineer - Offline Team - Voodoo/jd-information.md",
+  "metadata_file": "/Users/dylan/Projects/Resume/JDs/Senior ML Engineer - Offline Team - Voodoo/jd-crawl-result.json",
+  "title": "Senior ML Engineer - Offline Team",
+  "company": "Voodoo",
+  "fetched_url": "https://www.linkedin.com/jobs/view/4413048078/",
+  "warnings": [],
+  "attempts": [
+    {
+      "url": "https://www.linkedin.com/jobs/view/4413048078/",
+      "status": "success",
+      "title": "Senior ML Engineer - Offline Team",
+      "company": "Voodoo",
+      "warnings": [],
+      "error": ""
+    }
+  ]
+}

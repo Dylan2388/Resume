@@ -1,0 +1,20 @@
+{
+  "status": "success",
+  "folder": "/Users/dylan/Projects/Resume/JDs/Certification Specialist (iGaming) - Veikkausgroup",
+  "jd_file": "/Users/dylan/Projects/Resume/JDs/Certification Specialist (iGaming) - Veikkausgroup/jd-information.md",
+  "metadata_file": "/Users/dylan/Projects/Resume/JDs/Certification Specialist (iGaming) - Veikkausgroup/jd-crawl-result.json",
+  "title": "Certification Specialist (iGaming)",
+  "company": "Veikkausgroup",
+  "fetched_url": "https://www.veikkausgroup.com/en/careers/open-positions/certification-specialist-igaming",
+  "warnings": [],
+  "attempts": [
+    {
+      "url": "https://www.veikkausgroup.com/en/careers/open-positions/certification-specialist-igaming",
+      "status": "success",
+      "title": "Certification Specialist (iGaming)",
+      "company": "Veikkausgroup",
+      "warnings": [],
+      "error": ""
+    }
+  ]
+}

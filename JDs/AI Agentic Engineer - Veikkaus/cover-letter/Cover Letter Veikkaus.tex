@@ -1,0 +1,78 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+% Awesome CV LaTeX Template for Cover Letter
+
+%-------------------------------------------------------------------------------
+% CONFIGURATIONS
+%-------------------------------------------------------------------------------
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.8cm, footskip=.5cm}
+
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+
+%-------------------------------------------------------------------------------
+% PERSONAL INFORMATION
+%-------------------------------------------------------------------------------
+\name{Dylan}{Pham}
+\position{Machine Learning Engineer{\enskip\cdotp\enskip}Agentic Software Systems}
+
+\mobile{(+358) 504 763 601}
+\email{dylann.pham.96@gmail.com}
+\linkedin{dylanpn}
+
+
+%-------------------------------------------------------------------------------
+% LETTER INFORMATION
+%-------------------------------------------------------------------------------
+\recipient
+  {Veikkaus Recruitment Team}
+  {Veikkaus\\Helsinki, Finland}
+\letterdate{August 9, 2026}
+\lettertitle{Application for Lead Developer, AI}
+\letteropening{Dear Veikkaus Recruitment Team,}
+\letterclosing{Best regards,}
+% \letterenclosure[Attached]{Curriculum Vitae}
+
+
+%-------------------------------------------------------------------------------
+\begin{document}
+
+\makecvheader[R]
+
+\makecvfooter
+  {August 9, 2026}
+  {Dylan Pham~~~·~~~Cover Letter}
+  {}
+
+\makelettertitle
+
+%-------------------------------------------------------------------------------
+% LETTER CONTENT
+%-------------------------------------------------------------------------------
+\begin{cvletter}
+
+I am applying for the Lead Developer, AI position at Veikkaus because the goal of building an AI-native software-engineering operating model closely matches my current work at Ericsson. My focus is not limited to using AI as a coding assistant: I design collaborative agents, their handoffs, their operating boundaries, and the developer workflows around them so that agentic systems can execute meaningful engineering tasks while people retain clear ownership.
+
+At Ericsson, I designed a multi-agent build workflow using Kiro and Amazon Bedrock. When an agent completes a task, it generates a log artifact containing the context and results needed by the next agent. This creates a traceable handoff across specialized agents rather than relying on one isolated prompt or assistant. Within CI/CD, continuously deployed agents monitor pipeline execution and notify CI owners about errors; connected agents create trouble reports and issues, investigate failures, and recommend solutions. The tooling is used by approximately 70 team members, giving me practical experience moving agentic AI from individual experimentation into everyday engineering work.
+
+I also own ML training-pipeline features and serve as the primary handler of CI operations for a seven-person team. I define pipeline architecture, provide adoption guidance, coordinate one or two contributors depending on task scope, and onboard new contributors. This combination of architecture and daily operational responsibility has shaped how I approach the agentic development lifecycle: agents need explicit responsibilities, dependable context transfer, secure execution environments, human escalation paths, and workflows that developers can understand and trust. I have also built a context-aware coding assistant with reusable role-specific guidance and integrated agent workflows with Jira and Confluence to support consistent execution and issue handling.
+
+Reliability and responsibility are central to this work. I run agentic workflows in an Artifactory-controlled isolated environment and manage third-party governance across Python codebases in line with AI-security, GDPR, and internal requirements. My production background with Kubernetes, Kubeflow, MLflow, DVC, Helm, and Jenkins helps me treat agents as operated software systems rather than demonstrations. In parallel, as CIO and Business Partner at Frontier Leader Institute Vietnam, I have designed human--AI knowledge workflows and cloud infrastructure for AI processing and chatbot deployment, strengthening my perspective on how people and AI can share complex operational work.
+
+Veikkaus is proposing a meaningful shift in how software is created: human developers set intent and direction while collaborative agents increasingly handle execution. I would bring hands-on multi-agent architecture, production CI/CD automation, developer-enablement experience, and technical leadership grounded in secure, traceable workflows. I would welcome the opportunity to help shape the frameworks and working practices that allow Veikkaus's agents and engineering teams to operate effectively together.
+
+Thank you for considering my application.
+
+\end{cvletter}
+
+
+%-------------------------------------------------------------------------------
+\makeletterclosing
+
+\end{document}

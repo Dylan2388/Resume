@@ -1,0 +1,20 @@
+{
+  "status": "success",
+  "folder": "/Users/dylan/Projects/Resume/JDs/Machine Learning Engineer - ICEYE",
+  "jd_file": "/Users/dylan/Projects/Resume/JDs/Machine Learning Engineer - ICEYE/jd-information.md",
+  "metadata_file": "/Users/dylan/Projects/Resume/JDs/Machine Learning Engineer - ICEYE/jd-crawl-result.json",
+  "title": "Machine Learning Engineer",
+  "company": "ICEYE",
+  "fetched_url": "https://jobs.ashbyhq.com/iceye/8f7f141e-a48d-409e-96e4-f413afc738f0?src=LinkedIn",
+  "warnings": [],
+  "attempts": [
+    {
+      "url": "https://jobs.ashbyhq.com/iceye/8f7f141e-a48d-409e-96e4-f413afc738f0?src=LinkedIn",
+      "status": "success",
+      "title": "Machine Learning Engineer",
+      "company": "ICEYE",
+      "warnings": [],
+      "error": ""
+    }
+  ]
+}

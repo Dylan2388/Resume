@@ -1,0 +1,76 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+% Awesome CV LaTeX Template for Cover Letter
+
+%-------------------------------------------------------------------------------
+% CONFIGURATIONS
+%-------------------------------------------------------------------------------
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.8cm, footskip=.5cm}
+
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+
+%-------------------------------------------------------------------------------
+%\tPERSONAL INFORMATION
+%-------------------------------------------------------------------------------
+\name{Dylan}{Pham}
+\position{Lead Data Engineer{\enskip\cdotp\enskip}MLOps Engineer}
+
+\mobile{(+358) 504 763 601}
+\email{dylann.pham.96@gmail.com}
+\linkedin{dylanpn}
+
+
+%-------------------------------------------------------------------------------
+%\tLETTER INFORMATION
+%-------------------------------------------------------------------------------
+\recipient
+  {Taneli Valtonen and Veikkaus Group Recruitment Team}
+  {Veikkaus Group\\Helsinki, Finland}
+\letterdate{\today}
+\lettertitle{Application for Lead Data Engineer}
+\letteropening{Dear Taneli Valtonen and Veikkaus Group Recruitment Team,}
+\letterclosing{Best regards,}
+% \letterenclosure[Attached]{Curriculum Vitae}
+
+
+%-------------------------------------------------------------------------------
+\begin{document}
+
+\makecvheader[R]
+
+\makecvfooter
+  {\today}
+  {Dylan Pham~~~·~~~Cover Letter}
+  {}
+
+\makelettertitle
+
+%-------------------------------------------------------------------------------
+%\tLETTER CONTENT
+%-------------------------------------------------------------------------------
+\begin{cvletter}
+
+I am applying for the Lead Data Engineer role in Veikkaus Group's Data as a Service team. My background combines production data pipelines, SQL/Python data processing, cloud-native MLOps, and cross-functional delivery for operational systems. The role's focus on building reliable data foundations across ingestion, transformation, storage, and analytics matches the work I have done turning complex technical data into usable, production-ready capabilities.
+
+At Ericsson, I work as a Machine Learning Engineer / Machine Learning Ops specialist for large-scale network operations. I optimized a time-series data pipeline by implementing concurrent processing, achieving 100x faster data insertion and improving scalability for operational workloads. I also developed an ML application for a Software-Defined-Network product that detects bad weather conditions from network transmission signals, supporting proactive maintenance and reliability decisions. Beyond feature delivery, I maintain production ML pipelines with Docker, Kubernetes, Helm, Jenkins, DVC, Kubeflow, and MLflow, giving me practical experience with CI/CD, reproducible releases, lifecycle management, monitoring, and dependable platform operations.
+
+The Lead Data Engineer role also asks for someone who can improve team practices, guide others, and build alignment around long-term platform development. That is how I have worked across roles. At Ericsson, I collaborate with data scientists, network architects, and product teams to translate operational needs into reliable systems, and I manage third-party Python dependencies across codebases to improve GDPR release readiness and reduce security exposure. As CIO / Business Partner at Frontier Leader Institute Vietnam, I restructured fragmented operational inputs---including video recordings, Google Forms, participant feedback, and other data sources---into a human-AI workflow, while designing cloud infrastructure for hosting, data storage, AI processing, and chatbot deployments.
+
+I would bring Veikkaus a hands-on engineering profile grounded in data pipeline optimization, cloud-native delivery, technical processing, and careful operational ownership. I am especially interested in the opportunity to contribute to a team working with one of Finland's largest digital customer and event-data environments, where reliability, responsibility, and continuous improvement matter as much as technical depth.
+
+Thank you for considering my application. I would welcome the opportunity to discuss how my production data and MLOps experience could support Veikkaus Group's data platform development.
+
+\end{cvletter}
+
+
+%-------------------------------------------------------------------------------
+\makeletterclosing
+
+\end{document}

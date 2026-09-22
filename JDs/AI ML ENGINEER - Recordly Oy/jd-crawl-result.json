@@ -1,0 +1,20 @@
+{
+  "status": "success",
+  "folder": "/Users/dylan/Projects/Resume/JDs/AI ML ENGINEER - Recordly Oy",
+  "jd_file": "/Users/dylan/Projects/Resume/JDs/AI ML ENGINEER - Recordly Oy/jd-information.md",
+  "metadata_file": "/Users/dylan/Projects/Resume/JDs/AI ML ENGINEER - Recordly Oy/jd-crawl-result.json",
+  "title": "AI/ML ENGINEER",
+  "company": "Recordly Oy",
+  "fetched_url": "https://careers.recordlydata.com/jobs/7977243-ai-ml-engineer",
+  "warnings": [],
+  "attempts": [
+    {
+      "url": "https://careers.recordlydata.com/jobs/7977243-ai-ml-engineer",
+      "status": "success",
+      "title": "AI/ML ENGINEER",
+      "company": "Recordly Oy",
+      "warnings": [],
+      "error": ""
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+% Awesome CV LaTeX Template for Cover Letter
+
+%-------------------------------------------------------------------------------
+% CONFIGURATIONS
+%-------------------------------------------------------------------------------
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.8cm, footskip=.5cm}
+
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+
+%-------------------------------------------------------------------------------
+% PERSONAL INFORMATION
+%-------------------------------------------------------------------------------
+\name{Dylan}{Pham}
+\position{Senior Machine Learning Engineer{\enskip\cdotp\enskip}Production ML Systems}
+
+\mobile{(+358) 504 763 601}
+\email{dylann.pham.96@gmail.com}
+\linkedin{dylanpn}
+
+
+%-------------------------------------------------------------------------------
+% LETTER INFORMATION
+%-------------------------------------------------------------------------------
+\recipient
+  {Supercell Recruitment Team}
+  {Supercell\\Helsinki, Finland}
+\letterdate{August 23, 2026}
+\lettertitle{Application for Senior Machine Learning Engineer}
+\letteropening{Dear Supercell Recruitment Team,}
+\letterclosing{Best regards,}
+% \letterenclosure[Attached]{Curriculum Vitae}
+
+
+%-------------------------------------------------------------------------------
+\begin{document}
+
+\makecvheader[R]
+
+\makecvfooter
+  {August 23, 2026}
+  {Dylan Pham~~~·~~~Cover Letter}
+  {}
+
+\makelettertitle
+
+%-------------------------------------------------------------------------------
+% LETTER CONTENT
+%-------------------------------------------------------------------------------
+\begin{cvletter}
+
+I am applying for the Senior Machine Learning Engineer role because it connects two long-standing interests: building dependable production ML systems and understanding what makes players return to a game for years. At Ericsson, I own ML features, data and training pipelines, and the infrastructure that keeps them reliable. Outside work, I remain an active player who enjoys exploring how progression, collaboration, challenge, and surprise shape a lasting game experience. Supercell's focus on player-facing ML makes this combination especially meaningful to me.
+
+My current work spans both modeling and the systems around it. I implement models with TensorFlow and PyTorch, co-developed and deployed Go and gRPC communication across multiple microservices in a highly reliable, low-latency network environment, and introduced concurrent processing that made time-series data insertion 100 times faster. I also operate Kubernetes-based ML delivery and use Grafana and Prometheus to monitor ML-training and CI/CD clusters, plus a development cluster used by approximately 70 colleagues. This has taught me to treat latency, observability, and operational ownership as part of the ML product.
+
+I use Kiro with Claude Opus daily and built agents that monitor CI/CD failures, investigate root causes, and recommend solutions. I own ML training-pipeline features and primary CI operations for a seven-person team, where I define architecture and adoption guidance, coordinate contributors, onboard colleagues, and take part in regular code and documentation reviews. I would bring the same independent ownership and practical team enablement to Supercell's ML platform.
+
+My connection to games is personal rather than professional. I have played for many years and still seek out new genres, from Clash of Clans and Dota to Baldur's Gate 3, Hollow Knight, and Undertale. I have also spent years running tabletop role-playing games as a Dungeon Master, and enjoy systems such as Dungeons \& Dragons and Daggerheart. Designing and running campaigns has given me a practical understanding of game and experience design: shaping pacing, challenge, collaboration, and surprise, then adapting to player reactions to sustain emotion, agency, and engagement. That perspective is why personalization interests me: used well, it can make an experience more relevant without removing the discovery that makes games memorable.
+
+Supercell's small, trusted teams and emphasis on lasting player impact match how I prefer to work. I would welcome the opportunity to help game teams turn ML ideas into observable, scalable production systems and to learn from how those systems affect real player experiences. Thank you for considering my application.
+
+\end{cvletter}
+
+
+%-------------------------------------------------------------------------------
+\makeletterclosing
+
+\end{document}

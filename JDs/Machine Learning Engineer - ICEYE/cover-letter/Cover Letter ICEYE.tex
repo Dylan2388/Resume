@@ -1,0 +1,73 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+% Awesome CV LaTeX Template for Cover Letter
+
+%-------------------------------------------------------------------------------
+% CONFIGURATIONS
+%-------------------------------------------------------------------------------
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.8cm, footskip=.5cm}
+
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+%-------------------------------------------------------------------------------
+% PERSONAL INFORMATION
+%-------------------------------------------------------------------------------
+\name{Dylan}{Pham}
+\position{Machine Learning Engineer{\enskip\cdotp\enskip}Production ML Systems}
+
+\mobile{(+358) 504 763 601}
+\email{dylann.pham.96@gmail.com}
+\linkedin{dylanpn}
+\extrainfo{Authorized to work in Finland}
+
+%-------------------------------------------------------------------------------
+% LETTER INFORMATION
+%-------------------------------------------------------------------------------
+\recipient
+  {ICEYE Recruitment Team}
+  {ICEYE\\Espoo, Finland}
+\letterdate{August 24, 2026}
+\lettertitle{Application for Machine Learning Engineer}
+\letteropening{Dear ICEYE Recruitment Team,}
+\letterclosing{Best regards,}
+% \letterenclosure[Attached]{Curriculum Vitae}
+
+%-------------------------------------------------------------------------------
+\begin{document}
+
+\makecvheader[R]
+
+\makecvfooter
+  {August 24, 2026}
+  {Dylan Pham~~~·~~~Cover Letter}
+  {}
+
+\makelettertitle
+
+%-------------------------------------------------------------------------------
+% LETTER CONTENT
+%-------------------------------------------------------------------------------
+\begin{cvletter}
+
+I am applying for the Machine Learning Engineer role at ICEYE. I bring more than five years of software-development experience and currently own production ML features, data and training pipelines, and the infrastructure that keeps them reproducible and reliable at Ericsson. ICEYE's use of Earth Observation to help governments, insurers, and emergency responders make faster decisions makes this an especially meaningful opportunity to apply that production experience.
+
+My current work covers the full ML lifecycle. I develop and tune TensorFlow and PyTorch models, manage experiments with MLflow, perform hyperparameter tuning, and use DVC for model and data version configuration. I build and maintain cloud-based ML delivery with Docker, Kubernetes, Kubeflow, Jenkins, and CI/CD, and use Grafana and Prometheus to monitor ML-training and delivery clusters. I also introduced concurrent processing that made time-series network-data insertion 100 times faster and co-developed Go and gRPC services for a highly reliable, low-latency environment.
+
+One of the ML applications I delivered detects weather conditions from network signals to support proactive maintenance decisions. Although the underlying data differs from satellite imagery, the work required the same practical discipline that I would bring to ICEYE: building dependable data and training pipelines, validating model behavior, integrating the result into a broader product, and maintaining it in production. I work closely with data scientists, network architects, product teams, infrastructure engineers, and operational stakeholders to turn ambiguous needs into maintained ML capabilities.
+
+I hold a Master in Data Science from Aalto University and the University of Twente. My academic work included image segmentation and practical assignments with CNNs, RNNs, Transformers, graph neural networks, GANs, and VAEs, complementing my professional experience with deployed systems. I would welcome the opportunity to contribute this combination of model development, MLOps, software engineering, and operational ownership to ICEYE's Geospatial Machine Learning team.
+
+I am authorized to work in Finland and willing to undergo the required security screening. Thank you for considering my application.
+
+\end{cvletter}
+
+%-------------------------------------------------------------------------------
+\makeletterclosing
+
+\end{document}

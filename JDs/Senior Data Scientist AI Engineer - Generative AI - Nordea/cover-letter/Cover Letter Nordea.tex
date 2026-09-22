@@ -1,0 +1,93 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+% Awesome CV LaTeX Template for Cover Letter
+
+%-------------------------------------------------------------------------------
+% CONFIGURATIONS
+%-------------------------------------------------------------------------------
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.8cm, footskip=.5cm}
+
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+
+%-------------------------------------------------------------------------------
+% PERSONAL INFORMATION
+%-------------------------------------------------------------------------------
+\name{Dylan}{Pham}
+\position{Senior AI / Machine Learning Engineer{\enskip\cdotp\enskip}Generative AI Systems}
+
+\mobile{(+358) 504 763 601}
+\email{dylann.pham.96@gmail.com}
+\linkedin{dylanpn}
+
+
+%-------------------------------------------------------------------------------
+% LETTER INFORMATION
+%-------------------------------------------------------------------------------
+\recipient
+  {Wen Zhou, Head of Unit}
+  {Nordea\\Helsinki, Finland}
+\letterdate{August 23, 2026}
+\lettertitle{Application for Senior Data Scientist / AI Engineer -- Generative AI}
+\letteropening{Dear Wen Zhou,}
+\letterclosing{Best regards,}
+% \letterenclosure[Attached]{Curriculum Vitae}
+
+
+%-------------------------------------------------------------------------------
+\begin{document}
+
+\makecvheader[R]
+
+\makecvfooter
+  {August 23, 2026}
+  {Dylan Pham~~~·~~~Cover Letter}
+  {}
+
+\makelettertitle
+
+%-------------------------------------------------------------------------------
+% LETTER CONTENT
+%-------------------------------------------------------------------------------
+\begin{cvletter}
+
+I am applying for the Senior Data Scientist / AI Engineer -- Generative AI position because it 
+connects the direction of my career: from applying machine learning to KYC and risk screening to 
+operating GenAI systems in production. From my previous experience at Nexttech, I saw how model 
+quality affects identity assurance and trust. And from Ericsson, I now build and operate agentic systems 
+using LLM APIs, RAG, Kiro, and Amazon Bedrock. Nordea's Group Financial Crime Prevention team brings 
+these strands together in a domain where robust, responsible AI has direct consequences for trust 
+and safety.
+
+At Ericsson, I designed a multi-agent build workflow in which each completed task produces a structured 
+log artifact with the context and results needed by the next agent. I also deployed agents that monitor 
+CI/CD pipelines, investigate failures, and recommend solutions; the tooling is used by approximately 70 
+team members. That adoption required more than a working prototype: it required traceable handoffs, clear 
+operating boundaries, human ownership, and secure execution. Moving agentic AI into everyday engineering 
+work has taught me to design for operational trust, not only technical capability.
+
+That approach is reinforced by my wider production and business responsibilities. I own ML training-pipeline 
+features and primary CI operations for a seven-person team, run agentic workflows in an Artifactory-controlled 
+isolated environment, and manage third-party governance across Python codebases in line with AI-security, GDPR, 
+and internal requirements. Also, from my partially position as Business Partner at Frontier Leader Institute Vietnam, 
+I translate operational inputs into human--AI workflows and the infrastructure that supports them. Together with 
+my KYC experience, this gives me both the systems-engineering and stakeholder perspective needed to identify useful 
+AI applications and carry them into dependable operation.
+
+Nordea has already launched a generative AI product and is now building the next wave of use cases in financial-crime 
+prevention. I would welcome the opportunity to help turn high-impact ideas into production applications while keeping 
+monitoring, risk awareness, and human accountability integral to their design. Thank you for considering my application.
+
+\end{cvletter}
+
+
+%-------------------------------------------------------------------------------
+\makeletterclosing
+
+\end{document}

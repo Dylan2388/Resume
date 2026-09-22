@@ -1,0 +1,20 @@
+{
+  "status": "success",
+  "folder": "/Users/dylan/Projects/Resume/JDs/Applied AI Software Engineer - Softlandia Ltd",
+  "jd_file": "/Users/dylan/Projects/Resume/JDs/Applied AI Software Engineer - Softlandia Ltd/jd-information.md",
+  "metadata_file": "/Users/dylan/Projects/Resume/JDs/Applied AI Software Engineer - Softlandia Ltd/jd-crawl-result.json",
+  "title": "Applied AI Software Engineer",
+  "company": "Softlandia Ltd.",
+  "fetched_url": "https://www.linkedin.com/jobs/view/4437205585/",
+  "warnings": [],
+  "attempts": [
+    {
+      "url": "https://www.linkedin.com/jobs/view/4437205585/",
+      "status": "success",
+      "title": "Applied AI Software Engineer",
+      "company": "Softlandia Ltd.",
+      "warnings": [],
+      "error": ""
+    }
+  ]
+}

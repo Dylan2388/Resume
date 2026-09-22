@@ -1,0 +1,78 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+% Awesome CV LaTeX Template for Cover Letter
+
+%-------------------------------------------------------------------------------
+% CONFIGURATIONS
+%-------------------------------------------------------------------------------
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.8cm, footskip=.5cm}
+
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+
+%-------------------------------------------------------------------------------
+%	PERSONAL INFORMATION
+%-------------------------------------------------------------------------------
+\name{Dylan}{Pham}
+\position{Senior AI/ML Engineer{\enskip\cdotp\enskip}MLOps Engineer}
+
+\mobile{(+358) 504 763 601}
+\email{dylann.pham.96@gmail.com}
+\linkedin{dylanpn}
+
+
+%-------------------------------------------------------------------------------
+%	LETTER INFORMATION
+%-------------------------------------------------------------------------------
+\recipient
+  {Nordea Recruitment Team}
+  {Nordea Life \& Pension Finland\\Helsinki, Finland}
+\letterdate{\today}
+\lettertitle{Application for Senior AI / ML Engineer}
+\letteropening{Dear Nordea Recruitment Team,}
+\letterclosing{Best regards,}
+% \letterenclosure[Attached]{Curriculum Vitae}
+
+
+%-------------------------------------------------------------------------------
+\begin{document}
+
+\makecvheader[R]
+
+\makecvfooter
+  {\today}
+  {Dylan Pham~~~·~~~Cover Letter}
+  {}
+
+\makelettertitle
+
+%-------------------------------------------------------------------------------
+%	LETTER CONTENT
+%-------------------------------------------------------------------------------
+\begin{cvletter}
+
+I am applying for the Senior AI / ML Engineer role in Nordea Life's AI, Analytics and Automation unit. My strongest fit is production AI engineering: building ML applications, operating MLOps infrastructure, and helping models become reliable services rather than isolated experiments.
+
+At Ericsson, I work as a Machine Learning Engineer / Machine Learning Ops specialist on production systems for large-scale network operations. I developed an ML/AI application for a Software-Defined-Network product that detects bad weather conditions from network transmission signals, supporting proactive maintenance and system reliability. I also implemented concurrent processing for a time-series data pipeline, achieving 100x faster data insertion and improving scalability for operational workloads.
+
+The Nordea role emphasizes production readiness, cloud and MLOps foundations, explainability, AI risk, model uncertainty, and close collaboration with business and technical stakeholders. My day-to-day work maps well to that mix. I build and manage cloud-based ML systems with Docker, Kubernetes, Kaniko, Helm, Jenkins, DVC, Kubeflow, and MLflow, covering containerized delivery, CI/CD, reproducible experiments, lifecycle management, and monitoring. I also manage third-party Python dependencies across codebases, supporting GDPR-compliant releases and reducing security exposure.
+
+I bring a practical combination of machine learning, software engineering, and cross-functional delivery. I have worked with data scientists, network architects, product teams, and infrastructure stakeholders to turn requirements into AI-driven systems, and at Frontier Leader Institute Vietnam I designed human-AI workflows and cloud-based AI infrastructure for knowledge capture, data processing, and chatbot deployments. With a Master's in Data Science from Aalto University and the University of Twente, I can contribute both the technical depth and the production discipline needed for AI solutions in regulated environments.
+
+Nordea Life's focus on meaningful AI adoption, quality, and responsible delivery is a strong match for how I approach production ML work. I would welcome the opportunity to discuss how my MLOps, AI system delivery, and risk-aware engineering experience could support your AI platform and automation work.
+
+Thank you for considering my application.
+
+\end{cvletter}
+
+
+%-------------------------------------------------------------------------------
+\makeletterclosing
+
+\end{document}

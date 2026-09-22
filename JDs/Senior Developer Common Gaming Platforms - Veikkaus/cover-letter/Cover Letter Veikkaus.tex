@@ -1,0 +1,78 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+% Awesome CV LaTeX Template for Cover Letter
+
+%-------------------------------------------------------------------------------
+% CONFIGURATIONS
+%-------------------------------------------------------------------------------
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.8cm, footskip=.5cm}
+
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+
+%-------------------------------------------------------------------------------
+%	PERSONAL INFORMATION
+%-------------------------------------------------------------------------------
+\name{Dylan}{Pham}
+\position{Software Engineer{\enskip\cdotp\enskip}Platform \& MLOps Engineer}
+
+\mobile{(+358) 504 763 601}
+\email{dylann.pham.96@gmail.com}
+\linkedin{dylanpn}
+
+
+%-------------------------------------------------------------------------------
+%	LETTER INFORMATION
+%-------------------------------------------------------------------------------
+\recipient
+  {Jussi Iinatti and Veikkaus Recruitment Team}
+  {Veikkaus\\Helsinki, Finland}
+\letterdate{\today}
+\lettertitle{Application for Senior Developer, Common Gaming Platforms}
+\letteropening{Dear Jussi Iinatti and Veikkaus Recruitment Team,}
+\letterclosing{Best regards,}
+% \letterenclosure[Attached]{Curriculum Vitae}
+
+
+%-------------------------------------------------------------------------------
+\begin{document}
+
+\makecvheader[R]
+
+\makecvfooter
+  {\today}
+  {Dylan Pham~~~·~~~Cover Letter}
+  {}
+
+\makelettertitle
+
+%-------------------------------------------------------------------------------
+%	LETTER CONTENT
+%-------------------------------------------------------------------------------
+\begin{cvletter}
+
+I am applying for the Senior Developer, Common Gaming Platforms role at Veikkaus. The Aggregation Platform stands out to me because it is exactly the kind of engineering problem I enjoy: building a generalized, reliable integration layer that reduces time-to-market while still keeping quality, security, and operational responsibility high. My background combines production platform engineering, data pipeline optimization, cloud-native DevOps, and cross-functional delivery with architects, product teams, and data scientists.
+
+At Ericsson, I work as a Machine Learning Engineer / Machine Learning Ops specialist on production systems for large-scale network operations. I developed an ML application for a Software-Defined-Network product that detects bad weather conditions from network transmission signals, supporting proactive maintenance and reliability. I also optimized a time-series data pipeline by implementing concurrent processing, achieving 100x faster data insertion. Beyond application work, I build and maintain platform components with Docker, Kubernetes, Kaniko, Helm, Jenkins, Git, DVC, Kubeflow, and MLflow, covering containerized delivery, CI/CD, reproducible releases, lifecycle management, and monitoring for business-critical systems.
+
+The Veikkaus role also asks for someone who can handle uncertainty, break down complex topics, and bring educated views on code quality, DevOps, and API design. That matches how I have worked across teams. At Ericsson, I collaborate with data scientists, network architects, and product teams to translate unclear operational needs into reliable capabilities. I also manage third-party Python dependencies across codebases, improving GDPR release readiness and reducing security exposure. In my CIO / Business Partner role at Frontier Leader Institute Vietnam, I restructured fragmented operational inputs into a human-AI workflow and designed cloud infrastructure for hosting, data storage, AI processing, and chatbot deployments, enabling up to 5x employee productivity.
+
+My recent production work has centered on Python, Golang, SQL, JavaScript, Kubernetes, CI/CD, and OpenAPI/Swagger rather than claiming every technology in the posting. What I would bring to Veikkaus is the engineering discipline behind those tools: building clean and maintainable services, documenting interfaces, automating delivery, caring about observability and security, and working well with teammates when requirements are still evolving. Earlier in my career, I also worked as a Back-end Web Developer, leading a 3-person team maintaining management systems for two chain-store customers with more than 30 branches, which gave me practical experience with customer-facing backend reliability and team ownership.
+
+Veikkaus's emphasis on responsibility, teamwork, and courage is relevant to how I approach engineering work. A common gaming platform needs more than technical implementation; it needs careful trade-offs, clear interfaces, disciplined delivery, and a team culture where the best argument can win. I would welcome the opportunity to discuss how my production platform, DevOps, and integration-workflow experience could contribute to the Aggregation Platform team.
+
+Thank you for considering my application.
+
+\end{cvletter}
+
+
+%-------------------------------------------------------------------------------
+\makeletterclosing
+
+\end{document}

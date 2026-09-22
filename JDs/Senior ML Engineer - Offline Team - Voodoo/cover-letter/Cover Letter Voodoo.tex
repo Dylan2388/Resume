@@ -1,0 +1,76 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+% Awesome CV LaTeX Template for Cover Letter
+
+%-------------------------------------------------------------------------------
+% CONFIGURATIONS
+%-------------------------------------------------------------------------------
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.8cm, footskip=.5cm}
+
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+
+%-------------------------------------------------------------------------------
+% PERSONAL INFORMATION
+%-------------------------------------------------------------------------------
+\name{Dylan}{Pham}
+\position{Senior Machine Learning Engineer{\enskip\cdotp\enskip}ML Training Systems}
+
+\mobile{(+358) 504 763 601}
+\email{dylann.pham.96@gmail.com}
+\linkedin{dylanpn}
+
+
+%-------------------------------------------------------------------------------
+% LETTER INFORMATION
+%-------------------------------------------------------------------------------
+\recipient
+  {Voodoo Recruitment Team}
+  {Voodoo\\Helsinki, Finland}
+\letterdate{August 23, 2026}
+\lettertitle{Application for Senior ML Engineer - Offline Team}
+\letteropening{Dear Voodoo Recruitment Team,}
+\letterclosing{Best regards,}
+% \letterenclosure[Attached]{Curriculum Vitae}
+
+
+%-------------------------------------------------------------------------------
+\begin{document}
+
+\makecvheader[R]
+
+\makecvfooter
+  {August 23, 2026}
+  {Dylan Pham~~~·~~~Cover Letter}
+  {}
+
+\makelettertitle
+
+%-------------------------------------------------------------------------------
+% LETTER CONTENT
+%-------------------------------------------------------------------------------
+\begin{cvletter}
+
+I am applying for the Senior ML Engineer role on Voodoo's Models team because its scope matches the work I do best: turning training requirements into reliable, reusable ML systems. At Ericsson, I own production ML features together with their data and training pipelines, from model implementation and hyperparameter tuning through deployment, monitoring, and ongoing operation. Voodoo's focus on improving iteration speed while scaling training data and infrastructure is a direct fit for this experience.
+
+My current work combines modeling with performance-conscious pipeline engineering. I implement and tune models with TensorFlow and PyTorch, manage experiments with MLflow, and use DVC for model and data version configuration. I also introduced concurrent processing that made time-series data insertion 100 times faster. This work has made reproducibility, preprocessing efficiency, and operational constraints part of how I design an ML feature rather than concerns added after experimentation.
+
+I maintain Kubernetes-based ML delivery with Kubeflow, Docker, Helm, and Jenkins, and use Grafana and Prometheus across ML-training, CI/CD, and development clusters supporting approximately 70 colleagues. I also maintain Ericsson's internal EWS web service, Artifactory-supported offline tooling, and development clusters. Operating these systems in isolated environments has strengthened my approach to reliability, security, observability, and collaboration with infrastructure teams.
+
+Team enablement is part of that ownership. For a seven-person team, I define training-pipeline architecture and adoption guidance, coordinate contributors, review code and documentation, onboard colleagues, and mentor newcomers. I have also mentored bachelor's students at FPT University. I would bring this combination of hands-on ML engineering, platform ownership, and practical mentorship to Voodoo as the Models team expands its training capabilities and supports faster experimentation.
+
+Thank you for considering my application. I would welcome the opportunity to discuss how my production ML and pipeline experience could support Voodoo's ad-targeting systems in Helsinki.
+
+\end{cvletter}
+
+
+%-------------------------------------------------------------------------------
+\makeletterclosing
+
+\end{document}

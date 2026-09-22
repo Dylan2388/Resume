@@ -1,0 +1,20 @@
+{
+  "status": "success",
+  "folder": "/Users/dylan/Projects/Resume/JDs/Senior Machine Learning Engineer - Supercell",
+  "jd_file": "/Users/dylan/Projects/Resume/JDs/Senior Machine Learning Engineer - Supercell/jd-information.md",
+  "metadata_file": "/Users/dylan/Projects/Resume/JDs/Senior Machine Learning Engineer - Supercell/jd-crawl-result.json",
+  "title": "Senior Machine Learning Engineer",
+  "company": "Supercell",
+  "fetched_url": "https://supercell.com/en/careers/senior-machine-learning-engineer/afac0f22-9b86-4c60-8fe7-29f0e024126f/?source=Supercell.com",
+  "warnings": [],
+  "attempts": [
+    {
+      "url": "https://supercell.com/en/careers/senior-machine-learning-engineer/afac0f22-9b86-4c60-8fe7-29f0e024126f/?source=Supercell.com",
+      "status": "success",
+      "title": "Senior Machine Learning Engineer",
+      "company": "Supercell",
+      "warnings": [],
+      "error": ""
+    }
+  ]
+}

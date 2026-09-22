@@ -1,0 +1,78 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+% Awesome CV LaTeX Template for Cover Letter
+
+%-------------------------------------------------------------------------------
+% CONFIGURATIONS
+%-------------------------------------------------------------------------------
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.8cm, footskip=.5cm}
+
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+
+%-------------------------------------------------------------------------------
+%	PERSONAL INFORMATION
+%-------------------------------------------------------------------------------
+\name{Dylan}{Pham}
+\position{AI Infrastructure Engineer{\enskip\cdotp\enskip}MLOps Engineer}
+
+\mobile{(+358) 504 763 601}
+\email{dylann.pham.96@gmail.com}
+\linkedin{dylanpn}
+
+
+%-------------------------------------------------------------------------------
+%	LETTER INFORMATION
+%-------------------------------------------------------------------------------
+\recipient
+  {SOK Recruitment Team}
+  {SOK\\Helsinki, Finland}
+\letterdate{\today}
+\lettertitle{Application for AI Infrastructure Engineer}
+\letteropening{Dear SOK Recruitment Team,}
+\letterclosing{Best regards,}
+% \letterenclosure[Attached]{Curriculum Vitae}
+
+
+%-------------------------------------------------------------------------------
+\begin{document}
+
+\makecvheader[R]
+
+\makecvfooter
+  {\today}
+  {Dylan Pham~~~·~~~Cover Letter}
+  {}
+
+\makelettertitle
+
+%-------------------------------------------------------------------------------
+%	LETTER CONTENT
+%-------------------------------------------------------------------------------
+\begin{cvletter}
+
+I am applying for the AI Infrastructure Engineer role at SOK. The role is a strong match for the work I do now: building production ML systems, operating Kubernetes-based MLOps infrastructure, and helping AI solutions move from experiments into reliable services. SOK's focus on scalable, cost-effective, developer-friendly AI platforms is exactly the kind of infrastructure problem where my background can contribute.
+
+At Ericsson, I work as a Machine Learning Engineer / Machine Learning Ops specialist on production systems for large-scale network operations. I build and manage ML infrastructure using Docker, Kubernetes, Kaniko, Helm, Jenkins, Git, DVC, Kubeflow, and MLflow, covering containerized delivery, CI/CD, reproducible experiments, model lifecycle management, and monitoring. I also developed an ML application for a Software-Defined-Network product that detects bad weather conditions from network transmission signals, supporting proactive maintenance and reliability in operational environments.
+
+The SOK role emphasizes scalable workloads, reliability, observability, and efficient production operation. My strongest evidence for that is a time-series network data pipeline where I implemented concurrent processing and achieved 100x faster data insertion, improving scalability for large operational workloads. I also manage third-party Python dependencies across codebases, supporting GDPR release readiness and reducing security exposure. These experiences have made me pragmatic about production AI: the platform must be technically sound, observable, reproducible, and simple enough for teams to use consistently.
+
+I want to be transparent about the match. My current hands-on stack is strongest in Kubernetes, CI/CD, Kubeflow, MLflow, DVC, Python, Golang, SQL, and PyTorch-adjacent ML work. I would not claim direct production ownership of Terraform, AWS, Snowflake, HPC, or Finnish-language delivery. What I can bring immediately is production MLOps judgment, platform engineering discipline, and experience collaborating with data scientists, network architects, product teams, and infrastructure stakeholders. I am comfortable ramping into adjacent cloud and infrastructure tools when the production principles are clear.
+
+SOK's AI \& Analytics unit is working on the important part of AI adoption: making AI workloads reliable, scalable, cost-aware, and usable across the organization. I would welcome the opportunity to discuss how my production ML infrastructure and cross-functional delivery experience could support that work.
+
+Thank you for considering my application.
+
+\end{cvletter}
+
+
+%-------------------------------------------------------------------------------
+\makeletterclosing
+
+\end{document}

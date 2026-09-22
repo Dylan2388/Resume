@@ -1,0 +1,20 @@
+{
+  "status": "success",
+  "folder": "/Users/dylan/Projects/Resume/JDs/Senior Data Scientist AI Engineer - Generative AI - Nordea",
+  "jd_file": "/Users/dylan/Projects/Resume/JDs/Senior Data Scientist AI Engineer - Generative AI - Nordea/jd-information.md",
+  "metadata_file": "/Users/dylan/Projects/Resume/JDs/Senior Data Scientist AI Engineer - Generative AI - Nordea/jd-crawl-result.json",
+  "title": "Senior Data Scientist / AI Engineer - Generative AI",
+  "company": "Nordea",
+  "fetched_url": "https://www.linkedin.com/jobs/view/4441970824/",
+  "warnings": [],
+  "attempts": [
+    {
+      "url": "https://www.linkedin.com/jobs/view/4441970824/",
+      "status": "success",
+      "title": "Senior Data Scientist / AI Engineer - Generative AI",
+      "company": "Nordea",
+      "warnings": [],
+      "error": ""
+    }
+  ]
+}

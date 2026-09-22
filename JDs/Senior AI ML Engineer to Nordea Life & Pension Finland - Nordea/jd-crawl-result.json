@@ -1,0 +1,20 @@
+{
+  "status": "success",
+  "folder": "/Users/dylan/Projects/Resume/JDs/Senior AI ML Engineer to Nordea Life & Pension Finland - Nordea",
+  "jd_file": "/Users/dylan/Projects/Resume/JDs/Senior AI ML Engineer to Nordea Life & Pension Finland - Nordea/jd-information.md",
+  "metadata_file": "/Users/dylan/Projects/Resume/JDs/Senior AI ML Engineer to Nordea Life & Pension Finland - Nordea/jd-crawl-result.json",
+  "title": "Senior AI / ML Engineer to Nordea Life & Pension Finland",
+  "company": "Nordea",
+  "fetched_url": "https://www.linkedin.com/jobs/view/4391725275/",
+  "warnings": [],
+  "attempts": [
+    {
+      "url": "https://www.linkedin.com/jobs/view/4391725275/",
+      "status": "success",
+      "title": "Senior AI / ML Engineer to Nordea Life & Pension Finland",
+      "company": "Nordea",
+      "warnings": [],
+      "error": ""
+    }
+  ]
+}

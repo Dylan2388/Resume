@@ -1,0 +1,76 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+% Awesome CV LaTeX Template for Cover Letter
+
+%-------------------------------------------------------------------------------
+% CONFIGURATIONS
+%-------------------------------------------------------------------------------
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.8cm, footskip=.5cm}
+
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+
+%-------------------------------------------------------------------------------
+% PERSONAL INFORMATION
+%-------------------------------------------------------------------------------
+\name{Dylan}{Pham}
+\position{Applied AI Software Engineer{\enskip\cdotp\enskip}Backend and Agentic Systems}
+
+\mobile{(+358) 504 763 601}
+\email{dylann.pham.96@gmail.com}
+\linkedin{dylanpn}
+
+
+%-------------------------------------------------------------------------------
+% LETTER INFORMATION
+%-------------------------------------------------------------------------------
+\recipient
+  {Softlandia Recruitment Team}
+  {Softlandia Ltd.\\Tampere, Finland}
+\letterdate{August 24, 2026}
+\lettertitle{Application for Applied AI Software Engineer}
+\letteropening{Dear Softlandia Recruitment Team,}
+\letterclosing{Best regards,}
+% \letterenclosure[Attached]{Curriculum Vitae}
+
+
+%-------------------------------------------------------------------------------
+\begin{document}
+
+\makecvheader[R]
+
+\makecvfooter
+  {August 24, 2026}
+  {Dylan Pham~~~·~~~Cover Letter}
+  {}
+
+\makelettertitle
+
+%-------------------------------------------------------------------------------
+% LETTER CONTENT
+%-------------------------------------------------------------------------------
+\begin{cvletter}
+
+I am applying for the Applied AI Software Engineer role because Softlandia's approach closely matches how I prefer to build: use agents to accelerate delivery, while keeping architecture, review, debugging, performance, and reliability under clear human ownership. I am a naturally curious software builder who learns by exploring new tools and turning ideas into working systems. At Ericsson, that means using Kiro with Claude Opus daily while remaining accountable for the production software and operational decisions around it.
+
+I designed a multi-agent build workflow with Kiro and Amazon Bedrock in which LLM APIs, RAG, and structured log artifacts allow agents to transfer task context and results across a larger engineering process. I also deployed connected agents that monitor CI/CD pipelines, notify owners, log issues, investigate failures, and recommend solutions. The tooling supports approximately 70 colleagues and increased identified and resolved issues threefold. This work has taught me that useful agentic engineering depends as much on explicit boundaries, traceable handoffs, and maintainable workflows as it does on model capability.
+
+My backend and production background complements that agent experience. I co-developed and deployed Go and gRPC communication across multiple microservices in a highly reliable, low-latency network environment, and introduced concurrent processing that made time-series data insertion 100 times faster. I own ML features and their data and training pipelines through Kubernetes-based deployment and monitoring, using Grafana and Prometheus to keep CI/CD, development, and ML-training systems healthy. I also review code and documentation, define architecture and adoption guidance, and onboard contributors for a seven-person team.
+
+Softlandia's combination of high engineering standards, autonomy, and venture building is particularly relevant to me. Alongside Ericsson, I serve as Business Partner at Frontier Leader Institute Vietnam, where I build human--AI workflows and infrastructure for AI processing and chatbot deployment. In personal projects, I use Codex to keep experimenting with new agentic ways of building software. The opportunity to create AI-native products from scratch, learn quickly across different problem spaces, and contribute to a small team suits both my engineering background and my entrepreneurial mindset.
+
+I would welcome the opportunity to discuss how my agentic-development experience, backend systems work, and production ownership could contribute to Softlandia. Thank you for considering my application.
+
+\end{cvletter}
+
+
+%-------------------------------------------------------------------------------
+\makeletterclosing
+
+\end{document}

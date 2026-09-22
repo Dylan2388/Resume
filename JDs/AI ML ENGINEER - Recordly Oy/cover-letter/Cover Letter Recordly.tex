@@ -1,0 +1,77 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+% Awesome CV LaTeX Template for Cover Letter
+
+%-------------------------------------------------------------------------------
+% CONFIGURATIONS
+%-------------------------------------------------------------------------------
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.8cm, footskip=.5cm}
+
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+
+%-------------------------------------------------------------------------------
+% PERSONAL INFORMATION
+%-------------------------------------------------------------------------------
+\name{Dylan}{Pham}
+\position{AI/ML Engineer{\enskip\cdotp\enskip}Agentic Systems and MLOps}
+
+\mobile{(+358) 504 763 601}
+\email{dylann.pham.96@gmail.com}
+\linkedin{dylanpn}
+\extrainfo{Authorized to work in Finland}
+
+
+%-------------------------------------------------------------------------------
+% LETTER INFORMATION
+%-------------------------------------------------------------------------------
+\recipient
+  {Recordly Recruitment Team}
+  {Recordly Oy\\Finland}
+\letterdate{August 24, 2026}
+\lettertitle{Application for AI/ML Engineer}
+\letteropening{Dear Recordly Recruitment Team,}
+\letterclosing{Best regards,}
+% \letterenclosure[Attached]{Curriculum Vitae}
+
+
+%-------------------------------------------------------------------------------
+\begin{document}
+
+\makecvheader[R]
+
+\makecvfooter
+  {August 24, 2026}
+  {Dylan Pham~~~·~~~Cover Letter}
+  {}
+
+\makelettertitle
+
+%-------------------------------------------------------------------------------
+% LETTER CONTENT
+%-------------------------------------------------------------------------------
+\begin{cvletter}
+
+I am applying for the AI/ML Engineer role because Recordly's focus on practical systems that work in production closely matches how I build. My work sits at the intersection of machine learning, software engineering, and operations: I enjoy taking an unclear problem, learning whatever the solution requires, and remaining accountable from data and architecture through deployment, monitoring, and improvement. Recordly's tech-agnostic approach and its aim to turn data and AI into meaningful outcomes make this role especially relevant to me.
+
+At Ericsson, I developed an agentic microservice with LangChain, LangGraph, and prompt engineering to support ML-pipeline and CI/CD orchestration. I also designed multi-agent workflows using Amazon Bedrock, LLM APIs, RAG, and structured handoffs, and deployed agents that monitor pipelines, investigate failures, and recommend solutions. This tooling supports approximately 70 colleagues and increased identified and resolved issues threefold. The work has taught me that effective agentic systems need clear boundaries, reliable context flow, observable behavior, and sound judgment about where automation adds value.
+
+My production ML background complements that agentic experience. I own supervised ML features together with their data and training pipelines, implementing and tuning TensorFlow and PyTorch models and operating their lifecycle with Docker, Kubernetes, Kubeflow, MLflow, DVC, Jenkins, Grafana, and Prometheus. I have also introduced concurrent processing that made time-series data insertion 100 times faster and co-developed Go and gRPC communication across reliable, low-latency microservices. These responsibilities require close collaboration with data scientists, network architects, product teams, and infrastructure engineers to turn operational needs into maintained technical systems.
+
+I am drawn to the breadth of Recordly's work, from production ML and data pipelines to RAG applications and agentic architectures. Alongside Ericsson, I build human-AI workflows and AI-processing infrastructure at Frontier Leader Institute Vietnam, which has strengthened my interest in how people, data, and AI can work together productively. I would bring Recordly a production-first engineering mindset, strong ownership across the ML lifecycle, and genuine curiosity for unfamiliar problems and technologies.
+
+Thank you for considering my application. I would welcome the opportunity to discuss how my agentic-systems, MLOps, and production software experience could contribute to Recordly.
+
+\end{cvletter}
+
+
+%-------------------------------------------------------------------------------
+\makeletterclosing
+
+\end{document}
