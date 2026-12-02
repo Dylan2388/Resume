@@ -1,0 +1,20 @@
+{
+  "status": "success",
+  "folder": "/Users/dylan/Projects/Resume/JDs/AI Platform Engineer - Nordea",
+  "jd_file": "/Users/dylan/Projects/Resume/JDs/AI Platform Engineer - Nordea/jd-information.md",
+  "metadata_file": "/Users/dylan/Projects/Resume/JDs/AI Platform Engineer - Nordea/jd-crawl-result.json",
+  "title": "AI Platform Engineer",
+  "company": "Nordea",
+  "fetched_url": "https://www.linkedin.com/jobs/view/4465054408/",
+  "warnings": [],
+  "attempts": [
+    {
+      "url": "https://www.linkedin.com/jobs/view/4465054408/",
+      "status": "success",
+      "title": "AI Platform Engineer",
+      "company": "Nordea",
+      "warnings": [],
+      "error": ""
+    }
+  ]
+}

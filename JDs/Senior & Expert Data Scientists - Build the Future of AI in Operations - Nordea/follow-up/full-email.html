@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nordea — Full Email Responses</title>
+  <style>
+    body { margin: 0; background: #f3f4f6; color: #202124; font-family: Arial, Helvetica, sans-serif; }
+    .toolbar { max-width: 820px; margin: 24px auto 16px; padding: 0 24px; }
+    .toolbar h1 { font-size: 20px; margin: 0 0 10px; }
+    .toolbar p { font-size: 14px; line-height: 1.5; }
+    button { font: inherit; font-size: 14px; padding: 10px 16px; border: 1px solid #1a56db; border-radius: 6px; background: #1a56db; color: #fff; cursor: pointer; margin: 0 8px 8px 0; }
+    button.secondary { background: #fff; color: #1a56db; }
+    button:focus-visible { outline: 3px solid #9cc2ff; outline-offset: 3px; }
+    #copy-status { min-height: 21px; margin: 4px 0 0; }
+    .page { max-width: 820px; margin: 0 auto 32px; padding: 32px; background: #fff; border: 1px solid #e0e3e7; border-radius: 8px; }
+    @media (max-width: 600px) { .toolbar { padding: 0 16px; } .page { margin: 0 8px 16px; padding: 20px 16px; } }
+    @media print { body { background: #fff; } .toolbar { display: none; } .page { max-width: none; margin: 0; padding: 0; border: 0; } }
+  </style>
+</head>
+<body>
+  <header class="toolbar">
+    <h1>Nordea — Full Email Responses</h1>
+    <p>Your full email is below, including the greeting, all seven answers, and signature. Click Copy full email, then paste into your email composer. This toolbar is not copied.</p>
+    <button type="button" id="copy-button">Copy full email</button>
+    <button type="button" id="select-button" class="secondary">Select email</button>
+    <p id="copy-status" role="status" aria-live="polite">If copying is blocked, select the email and press Ctrl+C or ⌘C.</p>
+  </header>
+
+  <div class="page">
+    <main id="email-content" style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 1.6; color: #202124; background-color: #ffffff; text-align: left;">
+<p style="margin: 0 0 14px;">Dear Kinga,</p>
+
+<p style="margin: 0 0 14px;">Thank you for the questions. My answers are below.</p>
+
+<hr style="border: 0; border-top: 1px solid #dadce0; margin: 22px 0;">
+
+<h2 style="font-size: 18px; line-height: 1.35; margin: 28px 0 14px; font-weight: bold;">1. An AI application I took from idea to production</h2>
+<p style="margin: 0 0 14px;">My team ships a machine learning feature in a transport network management product. A model reads network measurements from microwave radio links and classifies what is disturbing them: rain fade, multipath interference caused by reflected radio signals, something physically blocking the path, or nothing wrong.</p>
+<p style="margin: 0 0 14px;">A customer told us one fault category was reported too often, and their field engineers could not find anything wrong with those links. Nothing had crashed. The model was confidently wrong, which is worse: repeated false alarms risked undermining operators' confidence in the whole feature. The cause was not the architecture. The model had only ever seen a dataset collected years earlier because we had never completed the integration of production data back into training.</p>
+<p style="margin: 0 0 14px;">I proposed that path and implemented all of it: importing and processing production data exports, a web tool for labelling, the converter into our training format, and the split into training, validation and test sets, and post validation compare new model with the previous one. The main obstacle was practical: the data are far too large to hold in memory, so the import streams from database and decompresses them rather than processing all at once.</p>
+<p style="margin: 0 0 14px;">The labelling tool is the part that mattered. Past data does not explain why the behaviour happened, so we relied on expert-reviewed labels and left uncertain periods unlabelled. The tool plots the link and draws the model's own prediction compared with engineer's selection, which makes the disagreement visible rather than described.</p>
+<p style="margin: 0 0 14px;">On ownership: I designed and implemented the tool and the data pipeline, and the domain engineers use them. Then I manage multiple model trainings and validations in our AI training cluster.</p>
+<p style="margin: 0 0 14px;">The outcome is a working feedback loop pipeline. Before this, no data from production could reach training; that cycle now takes 1-2 weeks. The customer-facing improvement is gradually verified as the model is getting better after every loop.</p>
+
+<h2 style="font-size: 18px; line-height: 1.35; margin: 0 0 14px; font-weight: bold;">2. Delivering a proof of concept within two weeks</h2>
+      <p style="margin: 0 0 14px;">I would treat the two weeks as a decision-making exercise, not simply a deadline for producing a demonstration.</p>
+      <p style="margin: 0 0 14px;"><strong>Days 1–2:</strong> Define one business problem, identify the stakeholder responsible for evaluating the result, and measure the current process. Agree on explicit Go/No-Go criteria before development. For an internal knowledge assistant, illustrative targets could include a 30% reduction in handling time after human review, an agreed minimum answer-quality level and useful coverage, and an operating cost below the value of the time saved. There must also be no unresolved critical privacy or security findings.</p>
+      <p style="margin: 0 0 14px;">I would check data access and approval requirements immediately. If these remained blocked at the end of Day 2, I would escalate, narrow the scope to approved sources, or use synthetic data. I would clearly distinguish technical feasibility demonstrated on synthetic data from business value validated on real work.</p>
+      <p style="margin: 0 0 14px;"><strong>Days 3–5:</strong> Build one complete workflow using existing infrastructure and approved services. Establish a representative evaluation set, including difficult and unanswerable cases.</p>
+      <p style="margin: 0 0 14px;"><strong>Days 6–9:</strong> Test with users, investigate failures, and measure quality, task completion time, latency, and cost—including human review and support.</p>
+      <p style="margin: 0 0 14px;"><strong>Day 10:</strong> Present the evidence against the agreed thresholds and recommend a controlled pilot, a narrower scope, or stopping. A promising demonstration alone would not justify production investment.</p>
+      <p style="margin: 0 0 14px;">I would leave out a polished interface, broad integrations, autonomous actions, and large-scale optimization—not access controls, safe data handling, or evaluation.</p>
+
+<h2 style="font-size: 18px; line-height: 1.35; margin: 28px 0 14px; font-weight: bold;">3. The three biggest differences between a successful prototype and a successful production application</h2>
+      <p style="margin: 0 0 14px;"><strong>First, demonstrated feasibility versus sustained business value.</strong> A prototype shows that an approach can work on selected examples. Production must improve a real workflow across representative cases. Success includes task completion, error rates, time saved, and user adoption—not just model accuracy. I would introduce the application to a small user group, provide training on its limitations and escalation routes, and establish regular reviews of user feedback before expanding deployment.</p>
+      <p style="margin: 0 0 14px;"><strong>Second, a working demonstration versus an operated service.</strong> Production needs defined targets for availability, response time, and incident recovery, with monitoring against those targets. It also needs fallback behavior, rollback, and a named support owner. Total cost of ownership includes compute, tokens, embeddings, storage, monitoring, human review, maintenance, and incident support. I would measure cost per successfully completed task, rather than treating a cheap model call as proof of an economical application.</p>
+      <p style="margin: 0 0 14px;"><strong>Third, informal experimentation versus accountable change.</strong> Production requires controlled data access, security and governance approval, reproducible releases, audit evidence, and regression testing. Changes to models, prompts, data, or retrieval must be evaluated before release. Someone must be responsible for deciding whether the application remains safe and useful as its inputs and operating environment change.</p>
+
+<h2 style="font-size: 18px; line-height: 1.35; margin: 28px 0 14px; font-weight: bold;">4. Key risks before deploying a GenAI solution using customer information</h2>
+      <p style="margin: 0 0 14px;">I would first clarify the intended use and potential harm. An internal summarization tool and a system influencing customer eligibility require different controls.</p>
+      <p style="margin: 0 0 14px;"><strong>Legal and governance risks:</strong> I would involve Privacy, Security, Legal/Compliance, and model-risk stakeholders to determine the applicable requirements and required internal approvals. This would include assessing GDPR obligations, the need for a data-protection impact assessment, and the system’s classification and obligations under the EU AI Act. Relevant vendor assurance, such as a SOC 2 report, would inform supplier assessment—not substitute for approval of the application.</p>
+      <p style="margin: 0 0 14px;"><strong>Data and security risks:</strong> I would map customer information across retrieval, generation, embeddings, logs, and third parties. Controls would cover data minimization, permissions, processing locations, retention, deletion, and provider training use. I would test for unauthorized retrieval, prompt injection, information leakage, and misuse of connected tools.</p>
+      <p style="margin: 0 0 14px;"><strong>Decision and customer-harm risks:</strong> Incorrect, biased, or misleading outputs could create financial loss or unfair treatment. Consequential outputs need appropriate human review, clear limitations, and a safe refusal or manual alternative.</p>
+      <p style="margin: 0 0 14px;"><strong>Financial risks:</strong> I would enforce request quotas, token limits, bounded retries and agent steps, and workload-level spending ceilings. Alerts alone would not be sufficient; the system must be able to stop or degrade safely before exceeding its limits.</p>
+      <p style="margin: 0 0 14px;"><strong>Incident risks:</strong> The response plan would specify how to isolate the affected service, revoke compromised access, preserve protected evidence, and maintain a manual fallback. A designated incident lead would coordinate Security, Privacy, Legal, and business owners. Those teams would assess customer and regulatory notifications, while Communications would manage any warranted public statements. Service restoration would require verified remediation, not merely a successful restart.</p>
+
+<h2 style="font-size: 18px; line-height: 1.35; margin: 28px 0 14px; font-weight: bold;">5. A situation where stakeholders could not define their requirements</h2>
+<p style="margin: 0 0 14px;">The customer report above identified a real problem but contained nothing measurable: too many of these, it does not match what we see, we would expect fewer. How many fewer, which ones count as small, and how the model should tell them apart were all open.</p>
+<p style="margin: 0 0 14px;">So instead of asking for a rule, I helped them express the judgement in a usable form. In a session with the customer-facing team we picked about eighty network links where the model misclassified. After that, the labelling tool turned those examples into usable labels: domain engineers marked up the charts, and the customer-facing team reviewed the result before we trained on it.</p>
+<p style="margin: 0 0 14px;">That dataset became a large part of the specification, though not all of it. We still needed an agreed position on the trade-off between missing a classification and raising a false one, and who signs off that it is acceptable. What I would do differently is agree an initial target at the start, derived from the current false-alarm rate and the operational cost of each kind of error, then revise it as evidence arrives.</p>
+
+<h2 style="font-size: 18px; line-height: 1.35; margin: 28px 0 14px; font-weight: bold;">6. An AI solution that did not perform as expected</h2>
+<p style="margin: 0 0 14px;">The classifier above passed its own evaluation and then made incorrect predictions in a customer's live network.</p>
+<p style="margin: 0 0 14px;">I started with the data rather than the model. In our issue, the only place the problem reproduced was the customer's own network, so we extracted the specific links where the model and reality disagreed instead of theorising. Two things came out of it. First, the training data predated the operating mode the deployment was running, so the model was being asked about conditions it had never seen. We also found defects in label assignment and feature preparation: one assigned the wrong class to a subset of the data, and a historical feature several classes rely on was being read out of order.</p>
+<p style="margin: 0 0 14px;">What we changed, in order. We fixed the label assignment and the feature ordering, then I built the ingestion and labelling path so the disputed cases could become training data at all. The training data was regenerated with the corrections applied, the per-link split added, then the newly labelled cases included. The corrections are in place, the pipeline is in use, and the labelled cases are in the training set. The step that remains is the comparison between the retrained model and the one in production, which is what confirms the customer-facing symptom is gone.</p>
+<p style="margin: 0 0 14px;">Drift detection is the first thing I would add, because nothing could tell us the input distribution had moved. It would not have caught either data defect. Those need validation on the training data itself and regression tests that fail if the reverse direction is mislabelled again.</p>
+
+<h2 style="font-size: 18px; line-height: 1.35; margin: 28px 0 14px; font-weight: bold;">7. High-level architecture for a RAG-based assistant in a regulated bank</h2>
+      <p style="margin: 0 0 14px;">I would begin with a narrowly scoped, read-only assistant for staff, using approved policy documents and no ability to execute customer transactions.</p>
+      <p style="margin: 0 0 14px;"><strong>Ingestion and knowledge management:</strong> Each source would have an owner, classification, access permissions, effective date, and revision identifier. Those attributes would remain attached to its chunks. Updates, withdrawals, deletions, and permission changes would propagate to the index, with checks for stale or incomplete content.</p>
+      <p style="margin: 0 0 14px;"><strong>Request and answer flow:</strong> The user would authenticate through the bank’s identity system. A policy-aware retrieval service would enforce the user’s permissions before any content reaches the model. Authorized passages would be retrieved and ranked, then assessed for relevance, currency, and conflicts. An approved model would generate an answer with document and revision citations. Retrieved text would be treated as untrusted evidence, not as instructions.</p>
+      <p style="margin: 0 0 14px;"><strong>Auditability:</strong> I would use structured, versioned audit events containing a request identifier, timestamp, access decision, retrieved document identifiers and revisions, model and prompt-template versions, safety decisions, latency, and usage. Where necessary, protected redacted question-and-answer records would support reconstruction. Logs would have access restrictions, integrity protection, and defined retention, with reviewable reports for authorized compliance reviewers and regulatory requests—not unrestricted storage of raw customer conversations.</p>
+      <p style="margin: 0 0 14px;"><strong>Refusal and human handoff:</strong> If authorized evidence were insufficient, conflicting, or outdated, the interface would state: “I cannot verify an answer from the available approved sources.” It would offer permitted source documents and a “Request review” action. That action would create a case for the designated policy owner or support team, containing the question, permitted references, refusal reason, and request identifier. The user would receive a case reference and the agreed response expectation.</p>
+      <p style="margin: 0;">Finally, release gates would test answer quality, retrieval coverage, permissions, prompt injection, leakage, and refusal behavior. Production would also have service targets, cost limits, monitoring, rollback, and named operational ownership.</p>
+
+<hr style="border: 0; border-top: 1px solid #dadce0; margin: 22px 0;">
+
+<p style="margin: 0 0 14px;">I am happy to discuss any of these examples in more detail.</p>
+
+<p style="margin: 0;">Best regards,<br>Hoang Dung Pham Nguyen</p>
+</main>
+  </div>
+
+  <script>
+    const emailContent = document.getElementById('email-content');
+    const copyStatus = document.getElementById('copy-status');
+
+    function selectAnswers() {
+      const selection = window.getSelection();
+      const range = document.createRange();
+      range.selectNodeContents(emailContent);
+      selection.removeAllRanges();
+      selection.addRange(range);
+    }
+
+    document.getElementById('select-button').addEventListener('click', () => {
+      selectAnswers();
+      copyStatus.textContent = 'Full email selected. Press Ctrl+C or ⌘C, then paste into your email.';
+    });
+
+    document.getElementById('copy-button').addEventListener('click', async () => {
+      const plainText = emailContent.innerText;
+      const formattedHtml = emailContent.outerHTML;
+
+      if (navigator.clipboard && navigator.clipboard.write && typeof ClipboardItem !== 'undefined') {
+        try {
+          await navigator.clipboard.write([
+            new ClipboardItem({
+              'text/html': new Blob([formattedHtml], { type: 'text/html' }),
+              'text/plain': new Blob([plainText], { type: 'text/plain' })
+            })
+          ]);
+          copyStatus.textContent = 'Copied with formatting. Paste into your email using Ctrl+V or ⌘V.';
+          return;
+        } catch {
+          // Local-file clipboard permissions vary; try copying the rendered selection.
+        }
+      }
+
+      selectAnswers();
+      try {
+        if (document.execCommand('copy')) {
+          copyStatus.textContent = 'Copied. Paste into your email using Ctrl+V or ⌘V.';
+          return;
+        }
+      } catch {
+        // The selected answer text remains available for manual copying.
+      }
+      copyStatus.textContent = 'Automatic copying is blocked. Full email is selected: press Ctrl+C or ⌘C.';
+    });
+  </script>
+</body>
+</html>
